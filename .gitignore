@@ -19,12 +19,10 @@ web/dist/
 *.tsbuildinfo
 
 # Environment
-.env
 config.toml
 
 # IDEs
 .idea/
-.vscode/
 *.swp
 *.swo
 *~
@@ -33,3 +31,4 @@ web/.vite/
 
 data/
 
+config.bat
